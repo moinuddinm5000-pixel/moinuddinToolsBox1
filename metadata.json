@@ -1,0 +1,6 @@
+{
+  "name": "OmniTools - Online Web Utilities & Multi-Tool Suite",
+  "description": "A modern, responsive collection of 30+ client-side web tools including PDF Image Extractor, Image Resizer, JSON Formatter, Text Converters, Barcode/QR Generators, and Calculators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
